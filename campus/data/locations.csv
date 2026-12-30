@@ -1,0 +1,16 @@
+id,name,x,y,type
+GATE,Main Gate,0,0,outdoor
+PARK,Parking,90,20,outdoor
+ADMIN,Admin Block,60,140,outdoor
+LIB,Library,220,180,outdoor
+LIB_IN,Library Reading Hall (indoor),235,195,indoor
+CS,School of Computing,330,120,outdoor
+CS_LAB,Computing Lab (indoor),345,130,indoor
+ENG,Engineering Block,360,260,outdoor
+CAFE,Cafeteria,180,300,outdoor
+MOSQUE,Mosque,60,290,outdoor
+AUD,Auditorium,140,200,outdoor
+SPORT,Sports Ground,300,380,outdoor
+HOST_B,Boys Hostel,80,420,outdoor
+HOST_G,Girls Hostel,430,360,outdoor
+MED,Medical Centre,200,60,outdoor
